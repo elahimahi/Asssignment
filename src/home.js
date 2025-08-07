@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import styled, { keyframes } from 'styled-components';
 
-// Dummy data for the author
+// Dummy data for the author:
 const authors = {
   'john-doe': {
     id: 'john-doe',
